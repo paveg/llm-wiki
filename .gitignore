@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+
+# Obsidian workspace-local cache (keep the vault, drop per-machine state)
+wiki/.obsidian/workspace*.json
+wiki/.obsidian/cache
+
+# Git worktrees created by the harness (project-local isolation)
+.claude/worktrees/
+
+# scratch
+.check-wiki.err
