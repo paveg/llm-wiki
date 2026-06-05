@@ -5,4 +5,5 @@ it relates to; this index is the top-level entry point.
 
 ## Meta
 
-<!-- pages describing this wiki and its patterns -->
+- [LLM Wiki Pattern](./llm-wiki-pattern.md) — the knowledge-base pattern this repo implements.
+- [RAG Comparison](./rag-comparison.md) — how the pattern differs from standard RAG.
