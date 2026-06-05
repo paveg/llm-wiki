@@ -2,6 +2,24 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2026-06-06 — ingest: https://arxiv.org/html/2606.05922v1
+
+- Saved raw input to sources/rho.md.
+- Created wiki/rho.md under "LLM agents".
+- Linked rho <-> mlevolve (both self-improving agents: solution vs. harness).
+
+## 2026-06-06 — ingest: https://arxiv.org/html/2606.06054v1
+
+- Saved raw input to sources/memgate.md.
+- Created wiki/memgate.md under "LLM agents".
+- Linked memgate <-> agent-memory, mragent, mage (the "beyond similarity" cluster; MemGate is the safety-angle member).
+
+## 2026-06-06 — ingest: https://arxiv.org/html/2606.06090v1
+
+- Saved raw input to sources/mage.md.
+- Created wiki/mage.md under "LLM agents".
+- Linked mage <-> agent-memory and mage <-> mragent (shared critique of semantic-similarity retrieval).
+
 ## 2026-06-05 — ingest: https://arxiv.org/html/2606.06036v1
 
 - Saved raw input to sources/mragent.md.

@@ -8,6 +8,9 @@ it relates to; this index is the top-level entry point.
 - [MLEvolve](./mlevolve.md) — self-evolving framework for automated ML algorithm discovery (Progressive MCGS + Retrospective Memory).
 - [Agent Memory (Characterization)](./agent-memory.md) — systems characterization of LLM agent memory; four-paradigm taxonomy and cost frontier.
 - [MRAgent (Reconstructed Graph Memory)](./mragent.md) — active reconstruction over a Cue–Tag–Content graph; memory is reconstructed, not retrieved.
+- [Mage (Memory as Execution State)](./mage.md) — organizes memory by execution-state tree (Grow/Compress/Maintain/Revise) instead of semantic similarity.
+- [MemGate (Trustworthy Memory Search)](./memgate.md) — gating layer for safe memory admission (stops leakage, sycophancy, memory-induced jailbreaks).
+- [RHO (Retrospective Harness Optimization)](./rho.md) — self-improves the agent harness from unlabeled trajectories; SWE-Bench Pro 59%→78% with no external grading.
 
 ## AI safety & governance
 

@@ -39,3 +39,7 @@ mid-reasoning.
 
 - [Agent Memory (Characterization)](./agent-memory.md) — MRAgent is an instance of
   the agentic-control-flow paradigm that paper profiles; here it is the design, there the cost analysis.
+- [Mage (Memory as Execution State)](./mage.md) — shares the critique of passive
+  similarity retrieval; Mage organizes by execution-state tree where MRAgent reconstructs over a graph.
+- [MemGate (Trustworthy Memory Search)](./memgate.md) — same "beyond similarity" stance
+  from the safety angle (admissibility) rather than retrieval expressiveness.

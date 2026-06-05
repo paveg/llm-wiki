@@ -36,3 +36,5 @@ cross-domain capability.
 - [Agent Memory (Characterization)](./agent-memory.md) — measures the system cost
   of agent memory designs; MLEvolve's Retrospective Memory is an instance of the
   agentic-control-flow paradigm it profiles.
+- [RHO (Retrospective Harness Optimization)](./rho.md) — a sibling self-improving
+  agent: MLEvolve evolves the solution, RHO evolves the harness itself.

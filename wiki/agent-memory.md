@@ -47,3 +47,7 @@ generation; ten systems are characterized on MemoryAgentBench and MemoryArena.
   agentic control flow); this paper measures the cost regime such memory incurs.
 - [MRAgent (Reconstructed Graph Memory)](./mragent.md) — a concrete agentic-memory
   design (active reconstruction over a graph) that this paper's taxonomy classifies.
+- [Mage (Memory as Execution State)](./mage.md) — another agentic design, organizing
+  memory by execution-state tree rather than the semantic similarity this paper profiles.
+- [MemGate (Trustworthy Memory Search)](./memgate.md) — an admission/gating layer over
+  retrieval addressing the safety axis (leakage, jailbreaks) this characterization does not.
