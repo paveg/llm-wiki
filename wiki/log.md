@@ -2,6 +2,36 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2026-06-07 — ingest: https://pubmed.ncbi.nlm.nih.gov/41212331/
+
+- Saved raw input to sources/rt-sarcopenia.md.
+- Created wiki/rt-sarcopenia.md under "Strength & conditioning".
+- Linked rt-sarcopenia <-> rt-dose-response and <-> training-to-failure (dose specialized to older/sarcopenic population).
+
+## 2026-06-07 — ingest: https://pubmed.ncbi.nlm.nih.gov/41065407/
+
+- Saved raw input to sources/rt-low-back-pain.md.
+- Created wiki/rt-low-back-pain.md under "Strength & conditioning".
+- Linked rt-low-back-pain <-> rt-dose-response (same intervention, clinical outcome vs. body composition).
+
+## 2026-06-07 — ingest: https://pubmed.ncbi.nlm.nih.gov/40405489/
+
+- Saved raw input to sources/fat-loss-modalities.md.
+- Created wiki/fat-loss-modalities.md under "Strength & conditioning".
+- Linked fat-loss-modalities <-> rt-dose-response (fat loss / FFM retention vs. muscle gain).
+
+## 2026-06-07 — ingest: https://pubmed.ncbi.nlm.nih.gov/41343037/
+
+- Saved raw input to sources/rt-dose-response.md.
+- Created wiki/rt-dose-response.md under "Strength & conditioning".
+- Linked rt-dose-response <-> training-to-failure ("how much" volume/frequency vs. "how hard" proximity to failure).
+
+## 2026-06-07 — ingest: https://pubmed.ncbi.nlm.nih.gov/33497853/
+
+- Saved raw input to sources/training-to-failure.md.
+- Created wiki/training-to-failure.md under a new "Strength & conditioning" category.
+- No cross-links: unrelated to the existing AI pages.
+
 ## 2026-06-06 — ingest: https://arxiv.org/html/2606.05922v1
 
 - Saved raw input to sources/rho.md.

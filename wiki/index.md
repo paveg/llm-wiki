@@ -15,3 +15,11 @@ it relates to; this index is the top-level entry point.
 ## AI safety & governance
 
 - [Risk Assessment of Autonomous Driving](./av-risk-assessment.md) — integrates technical failures, ethical dilemmas, and policy across five jurisdictions.
+
+## Strength & conditioning
+
+- [Training to Failure vs Non-Failure (Meta-analysis)](./training-to-failure.md) — failure is not required for strength/hypertrophy gains (15-study meta-analysis).
+- [Resistance Training Dose-Response (Volume & Frequency)](./rt-dose-response.md) — volume drives both adaptations; frequency mainly helps strength (67-study meta-regression).
+- [Concurrent vs Resistance vs Aerobic Training for Fat Loss](./fat-loss-modalities.md) — aerobic/concurrent win on absolute fat loss; resistance better retains muscle (36-study meta-analysis).
+- [Resistance Training for Chronic Low Back Pain](./rt-low-back-pain.md) — progressive RT (≥12 weeks) reduces pain and disability in chronic low back pain (10-RCT meta-analysis).
+- [Resistance Training for Sarcopenia (Older Adults)](./rt-sarcopenia.md) — improves strength/function in sarcopenia, but gains fall below clinical-importance thresholds (24-RCT meta-analysis).
