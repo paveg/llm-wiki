@@ -38,3 +38,5 @@ strength. Separating direct from indirect sets is essential to get the dose righ
   intervention aimed at a clinical outcome (pain/disability) instead of muscle size.
 - [Resistance Training for Sarcopenia (Older Adults)](./rt-sarcopenia.md) — this
   general dose-response specialized to a sarcopenic older population.
+- [Resistance Training for Type 2 Diabetes (Older Adults)](./rt-type2-diabetes.md) —
+  the same intervention specialized to metabolic/inflammatory outcomes in T2DM.

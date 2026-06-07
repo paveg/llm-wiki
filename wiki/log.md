@@ -2,6 +2,12 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2026-06-07 — ingest: https://pubmed.ncbi.nlm.nih.gov/41106502/
+
+- Saved raw input to sources/rt-type2-diabetes.md.
+- Created wiki/rt-type2-diabetes.md under "Strength & conditioning".
+- Linked rt-type2-diabetes <-> rt-dose-response and <-> rt-sarcopenia (older-adult clinical RT).
+
 ## 2026-06-07 — ingest: https://pubmed.ncbi.nlm.nih.gov/41212331/
 
 - Saved raw input to sources/rt-sarcopenia.md.

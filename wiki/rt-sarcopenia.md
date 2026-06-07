@@ -32,3 +32,6 @@ programs with **higher frequency** at optimal dose ranges.
   the general dose-response this paper specializes to a sarcopenic older population.
 - [Training to Failure vs Non-Failure (Meta-analysis)](./training-to-failure.md) —
   that review flagged older adults as understudied; this one targets exactly that group.
+- [Resistance Training for Type 2 Diabetes (Older Adults)](./rt-type2-diabetes.md) —
+  a sibling older-adult clinical use of RT, on metabolic/inflammatory rather than
+  strength/function outcomes.
