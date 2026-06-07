@@ -10,6 +10,10 @@ Knowledge is compiled once and kept current, so cross-references compound.
 - `wiki/` — the knowledge layer. **Claude is the writer.** Create and maintain pages,
   the index, and the log here.
 - `CLAUDE.md` — this schema. Conventions live here, not in scattered prose.
+- `notes/` — personal scratch (plans, drafts). Tracked in git, but **outside the
+  wiki knowledge layer**: do not read, cite, or index it during query, ingest, or
+  lint, and never treat its content as wiki knowledge. It is not part of the wiki
+  graph and is not checked by `scripts/check-wiki.sh`.
 
 ## Page conventions
 
