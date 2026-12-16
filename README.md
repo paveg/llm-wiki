@@ -32,7 +32,8 @@ scripts/   check-wiki.sh — structural verification
 ```bash
 ./scripts/check-wiki.sh
 ```
-Confirms every wiki link resolves and `index.md` lists every topic page.
+Confirms links resolve, `index.md` lists every topic page, and pages and log
+follow `CLAUDE.md`. CI runs it on every PR.
 
 ## Obsidian (optional)
 
