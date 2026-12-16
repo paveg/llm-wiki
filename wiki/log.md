@@ -2,6 +2,11 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2026-12-16 — ingest: https://github.com/dankogai/tsugi
+
+- Saved raw input to sources/tsugi.md (repo at 28db698, local run notes, MoonBit status).
+- Created wiki/tsugi.md under new category "Programming languages" (comparison with Go, Rust, TypeScript, MoonBit; use cases).
+
 ## 2026-06-07 — ingest: https://pubmed.ncbi.nlm.nih.gov/41106502/
 
 - Saved raw input to sources/rt-type2-diabetes.md.
