@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Structural check for the LLM Wiki: link resolution + index coverage.
+# Structural check for the LLM Wiki: links, index coverage, page frontmatter and Related, log format.
 # Exit 0 = all good. Exit 1 = at least one violation (details on stderr).
 set -euo pipefail
 
@@ -50,12 +50,51 @@ while IFS= read -r page; do
   fi
 done < <(find "$wiki_dir" -maxdepth 1 -name '*.md' -type f)
 
+# (3) Page conventions: frontmatter fields, existing sources, a Related section.
+while IFS= read -r page; do
+  base="$(basename "$page")"
+  case "$base" in
+    index.md|log.md) continue ;;
+  esac
+  fm="$(awk 'NR==1 && $0!="---" {exit} NR>1 && $0=="---" {exit} NR>1 {print}' "$page")"
+  for key in title updated tags sources; do
+    if ! printf '%s\n' "$fm" | grep -q "^$key: "; then
+      echo "FAIL: $base frontmatter lacks '$key:'" >&2
+      status=1
+    fi
+  done
+  if ! printf '%s\n' "$fm" | grep -qE '^updated: [0-9]{4}-[0-9]{2}-[0-9]{2}$'; then
+    echo "FAIL: $base 'updated:' is not YYYY-MM-DD" >&2
+    status=1
+  fi
+  srcs="$(printf '%s\n' "$fm" | sed -n 's/^sources: \[\(.*\)\]$/\1/p' | tr ',' '\n' | sed 's/^ *//; s/ *$//')"
+  while IFS= read -r src; do
+    [ -z "$src" ] && continue
+    if [ ! -f "$wiki_dir/$src" ]; then
+      echo "FAIL: $base lists missing source $src" >&2
+      status=1
+    fi
+  done <<< "$srcs"
+  if ! grep -q '^## Related$' "$page"; then
+    echo "FAIL: $base has no '## Related' section" >&2
+    status=1
+  fi
+done < <(find "$wiki_dir" -maxdepth 1 -name '*.md' -type f)
+
+# (4) Log entries: '## YYYY-MM-DD[ HH:MM] — <operation>: <target>'.
+while IFS= read -r heading; do
+  if ! printf '%s\n' "$heading" | grep -qE '^## [0-9]{4}-[0-9]{2}-[0-9]{2}( [0-9]{2}:[0-9]{2})? — [a-z]+: .+'; then
+    echo "FAIL: log.md heading does not match the entry format: $heading" >&2
+    status=1
+  fi
+done < <(grep '^## ' "$wiki_dir/log.md")
+
 if [ -f "$err_file" ]; then
   rm -f "$err_file"
   status=1
 fi
 
 if [ "$status" -eq 0 ]; then
-  echo "OK: all wiki links resolve and index.md covers every topic page"
+  echo "OK: links resolve, index.md covers every page, pages and log follow CLAUDE.md"
 fi
 exit "$status"

@@ -32,22 +32,10 @@ scripts/   check-wiki.sh — structural verification
 ```bash
 ./scripts/check-wiki.sh
 ```
-Confirms every wiki link resolves and `index.md` lists every topic page.
+Confirms links resolve, `index.md` lists every topic page, and pages and log
+follow `CLAUDE.md`. CI runs it on every PR.
 
 ## Obsidian (optional)
 
 Open the `wiki/` folder as an Obsidian vault. Standard Markdown links resolve in
 the graph and backlinks panels — no `[[wikilink]]` syntax required.
-
-## Starting your own wiki
-
-This repo ships a seed sample (the LLM Wiki pattern itself) to demonstrate
-structure. To start a real wiki, delete the sample and reset the navigation:
-
-```bash
-rm sources/llm-wiki-pattern.md wiki/llm-wiki-pattern.md wiki/rag-comparison.md
-# then clear the Meta entries in wiki/index.md and reset wiki/log.md
-```
-
-Adapt the categories in `wiki/index.md` and the conventions in `CLAUDE.md` to
-your domain.

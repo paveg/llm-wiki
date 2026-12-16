@@ -50,7 +50,7 @@ listed here.
 
 ## log.md
 
-Append-only, newest first. Each entry uses a parseable timestamp and operation:
+Append-only, newest first. Each entry uses a date (time optional) and an operation:
 
 ```markdown
 ## 2026-06-05 14:30 — ingest: sources/foo.md

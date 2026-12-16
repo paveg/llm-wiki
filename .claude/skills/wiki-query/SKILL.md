@@ -12,7 +12,7 @@ When the user asks something the wiki may already cover, answer from the wiki.
 1. Search `wiki/*.md` for relevant pages (start from `wiki/index.md`). Do **not**
    read from `sources/` — the wiki is the answer layer.
 2. Synthesize an answer. Cite the pages you used as Markdown links, e.g.
-   `(see [LLM Wiki Pattern](wiki/llm-wiki-pattern.md))`.
+   `(see [Mage](wiki/mage.md))`.
 3. If the wiki does not cover the question, say so plainly and offer to `/ingest`
    a source that would.
 4. If the answer is valuable and not yet captured, offer to file it back: update
