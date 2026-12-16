@@ -24,3 +24,7 @@ it relates to; this index is the top-level entry point.
 - [Resistance Training for Chronic Low Back Pain](./rt-low-back-pain.md) — progressive RT (≥12 weeks) reduces pain and disability in chronic low back pain (10-RCT meta-analysis).
 - [Resistance Training for Sarcopenia (Older Adults)](./rt-sarcopenia.md) — improves strength/function in sarcopenia, but gains fall below clinical-importance thresholds (24-RCT meta-analysis).
 - [Resistance Training for Type 2 Diabetes (Older Adults)](./rt-type2-diabetes.md) — improves insulin resistance (HbA1c −0.55%), muscle, and CRP in older T2DM adults (43-RCT meta-analysis).
+
+## Programming languages
+
+- [tsugi (Programming Language)](./tsugi.md) — WasmGC-only, GC'd, Swift/OCaml-style language; compared with Go, Rust, TypeScript, MoonBit.
