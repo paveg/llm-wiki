@@ -2,6 +2,11 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2026-12-16 — ingest: https://blog.cloudflare.com/oidc-workers-bindings/
+
+- Saved raw input to sources/cloudflare-oidc-workers-bindings.md (from fetch-tool summaries; blog host not directly reachable).
+- Created wiki/cloudflare-oidc-workers-bindings.md under new category "Cloud & security".
+
 ## 2026-12-16 — ingest: https://github.com/dankogai/tsugi
 
 - Saved raw input to sources/tsugi.md (repo at 28db698, local run notes, MoonBit status).
