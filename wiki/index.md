@@ -28,3 +28,7 @@ it relates to; this index is the top-level entry point.
 ## Programming languages
 
 - [tsugi (Programming Language)](./tsugi.md) — WasmGC-only, GC'd, Swift/OCaml-style language; compared with Go, Rust, TypeScript, MoonBit.
+
+## Cloud & security
+
+- [Cloudflare OIDC Workers Bindings](./cloudflare-oidc-workers-bindings.md) — keyless calls from Workers to AWS/GCP/Anthropic/OpenAI via Cloudflare-issued OIDC identity (open beta).
