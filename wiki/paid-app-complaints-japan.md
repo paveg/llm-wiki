@@ -1,0 +1,46 @@
+---
+title: Paid Apps People Complain About in Japan
+updated: 2027-01-01
+tags: [product, market-research, japan, app-store]
+sources: [../sources/app-store-complaints-japan-2026-12.md]
+---
+
+# Paid Apps People Complain About in Japan
+
+Question: in which app categories do people pay and still complain, where the data can stay on the device and no
+third-party API is needed?
+
+Answer: sheet music viewers look strongest. Home stock and collection records follow, both crowded. None has been checked
+with users yet.
+
+| Category | Who pays now | Repeated complaint | Main weakness |
+| --- | --- | --- | --- |
+| Sheet music viewers | forScore ¥4,000; Piascore upgrade $5.99 | annotations and scores disappear, crashes after updates | pen input must match mature apps |
+| Home stock | Limiter ¥120 a month; うちメモ ¥360 | data lost, tedious entry | many new apps, some already predict run-out |
+| Collections and books | monoca 2 full version | data lost, no way to move it | many free apps |
+
+## Sheet music viewers
+
+- Both leading apps have the same complaint. Reviews of forScore report vanishing annotations from 2022 to August 2026;
+  Piascore reviews report lost or overwritten scores, and crashes after version 7 in September 2026.
+- Lost annotations cannot be recreated easily before a performance, and a chat assistant does not replace a page on a music stand.
+- 10.2% of people aged 10 or older in Japan played an instrument in 2021. How many read scores on a tablet is unknown.
+- A possible system of action: keep every annotation version, then pick the bars to practise next from marks and the concert date.
+  Practice journals exist as separate apps; whether any viewer does this was not checked.
+
+## Dropped
+
+- Clothes: XZ has many complaints, but Google Photos announced a wardrobe built from photos.
+- Nurse shifts: the leading app is free, so there is little sign of payment.
+- Notation: Flat has many complaints, but it is an editor with cloud storage and a large feature set.
+- Chores: いつやった？ complaints are mostly about the free limit and one migration bug.
+
+## Limits
+
+- The complaint figures come from word counts on a third-party site, and low-star reviews show the worst cases. The apps
+  still average about four stars, except XZ at about three.
+- Categories were chosen by hand, so others may be missing.
+
+## Related
+
+- [Underserved App Candidates in Japan](./underserved-app-candidates-japan.md) — earlier candidates and why most were dropped

@@ -2,6 +2,11 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2027-01-01 — query: which paid apps people keep complaining about
+
+- Saved raw input to sources/app-store-complaints-japan-2026-12.md (from fetch-tool summaries).
+- Created wiki/paid-app-complaints-japan.md; updated wiki/index.md; linked from wiki/underserved-app-candidates-japan.md.
+
 ## 2026-12-31 — query: whether a household finance app can avoid bank connection outages
 
 - Saved raw input to sources/household-finance-apps-2026-12.md (from fetch-tool summaries).
