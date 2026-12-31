@@ -2,7 +2,7 @@
 title: Underserved App Candidates in Japan (Deadline-Driven Niches)
 updated: 2026-12-31
 tags: [market-research, mobile-apps, japan, pricing]
-sources: [../sources/niche-app-survey-2026-12.md, ../sources/food-allergy-home-intake.md, ../sources/disabled-child-procedures.md, ../sources/family-guardian-reports.md, ../sources/family-guardian-tools-2026-12.md, ../sources/parent-care-apps-2026-12.md, ../sources/wedding-planning-apps-2026-12.md]
+sources: [../sources/niche-app-survey-2026-12.md, ../sources/food-allergy-home-intake.md, ../sources/disabled-child-procedures.md, ../sources/family-guardian-reports.md, ../sources/family-guardian-tools-2026-12.md, ../sources/parent-care-apps-2026-12.md, ../sources/wedding-planning-apps-2026-12.md, ../sources/party-organiser-apps-2026-12.md]
 ---
 
 # Underserved App Candidates in Japan (Deadline-Driven Niches)
@@ -105,6 +105,12 @@ several of them free. Easy-to-build deadline trackers are already crowded, so ea
 Checked separately and not scored. About 218,000 couples a year hold a reception (505,656 marriages × 43.1%),
 but each uses such an app once. Checklists, invitations, replies and some seating charts are already free, funded
 by advertising or gift payment fees, and after-party organisers have イベサポ.
+
+## Year-end parties and reunions: do not build
+
+Checked separately and not scored. Each step has a free or cheap tool: 調整さん and LINE's scheduling agent for dates,
+のみらく for restaurants, 幹事Pay for collecting and chasing fees, and a ¥800 kit for reunion rosters. LINE already holds the
+group chat, so an added app has to pull participants out of it. Handling the money may require registration.
 
 ## What to check next
 
