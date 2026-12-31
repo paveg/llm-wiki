@@ -2,6 +2,11 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2026-12-31 — query: which narrow app markets in Japan have weak competition
+
+- Saved raw input to sources/food-allergy-home-intake.md, sources/family-guardian-reports.md, sources/disabled-child-procedures.md and sources/niche-app-survey-2026-12.md (from fetch-tool summaries).
+- Created wiki/underserved-app-candidates-japan.md under new category "Product & market research".
+
 ## 2026-12-16 — ingest: https://blog.cloudflare.com/oidc-workers-bindings/
 
 - Saved raw input to sources/cloudflare-oidc-workers-bindings.md (from fetch-tool summaries; blog host not directly reachable).

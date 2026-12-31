@@ -32,3 +32,7 @@ it relates to; this index is the top-level entry point.
 ## Cloud & security
 
 - [Cloudflare OIDC Workers Bindings](./cloudflare-oidc-workers-bindings.md) — keyless calls from Workers to AWS/GCP/Anthropic/OpenAI via Cloudflare-issued OIDC identity (open beta).
+
+## Product & market research
+
+- [Underserved App Candidates in Japan](./underserved-app-candidates-japan.md) — twelve deadline-driven niches scored; food allergy home intake, family guardian reports and disabled child paperwork pass the competition gate.
