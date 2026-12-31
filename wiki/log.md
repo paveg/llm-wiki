@@ -2,6 +2,11 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2026-12-31 — query: whether to build an app for family guardian reports
+
+- Saved raw input to sources/family-guardian-tools-2026-12.md (from fetch-tool summaries).
+- Updated wiki/underserved-app-candidates-japan.md: family guardian reports now fail the competition gate; added App Store limits to food allergy.
+
 ## 2026-12-31 — query: competition for apps that help adult children support ageing parents
 
 - Saved raw input to sources/parent-care-apps-2026-12.md (from fetch-tool summaries).

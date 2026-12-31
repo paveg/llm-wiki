@@ -2,7 +2,7 @@
 title: Underserved App Candidates in Japan (Deadline-Driven Niches)
 updated: 2026-12-31
 tags: [market-research, mobile-apps, japan, pricing]
-sources: [../sources/niche-app-survey-2026-12.md, ../sources/food-allergy-home-intake.md, ../sources/disabled-child-procedures.md, ../sources/family-guardian-reports.md, ../sources/parent-care-apps-2026-12.md]
+sources: [../sources/niche-app-survey-2026-12.md, ../sources/food-allergy-home-intake.md, ../sources/disabled-child-procedures.md, ../sources/family-guardian-reports.md, ../sources/family-guardian-tools-2026-12.md, ../sources/parent-care-apps-2026-12.md]
 ---
 
 # Underserved App Candidates in Japan (Deadline-Driven Niches)
@@ -10,10 +10,11 @@ sources: [../sources/niche-app-survey-2026-12.md, ../sources/food-allergy-home-i
 Question: which narrow Japanese markets have weak competition, a clear cost for doing
 nothing, and work that a chat assistant does not finish (monitoring, evidence, several people)?
 
-**Answer (December 2026):** four of fifteen candidates pass the competition gate. Home
-intake for food allergy, court reports by family guardians and paperwork for families of
-disabled children score within two points of each other, so their order is not decisive.
-Clearing up a parent's contracts also passes but scores lower. Demand is unproven for all four.
+**Answer (December 2026):** no candidate is ready to build. Three of fifteen pass the
+competition gate, and each has a serious weakness: home intake for food allergy (medical
+regulation), paperwork for families of disabled children (nobody found paying), and a parent's
+contracts (rarely repeated). Family guardian reports passed at first but failed a closer look,
+which found a free official Excel set, a free preview app and a ¥990/mo bank service.
 
 ## Scores
 
@@ -23,7 +24,6 @@ number of potential buyers is unknown. A candidate passes only if "Gap" (weak co
 | Candidate | Market | Gap | Pays | Recurs | Software solves it | Solo build | Reach | Total |
 |---|---|---|---|---|---|---|---|---|
 | **Food allergy home intake** | 2 | 4 | 3 | 5 | 4 | 3 | 3 | 24 |
-| **Family guardian reports** | 2 | 3 | 4 | 4 | 4 | 3 | 3 | 23 |
 | **Disabled child paperwork** | 3 | 3 | 3 | 3 | 3 | 4 | 3 | 22 |
 | **Parent's contracts** | 2 | 3 | 3 | 2 | 2 | 4 | 3 | 19 |
 | Ticket lottery deadlines | 2 | 1 | 5 | 5 | 5 | 5 | 3 | 26 |
@@ -34,6 +34,7 @@ number of potential buyers is unknown. A candidate passes only if "Gap" (weak co
 | Entrance exam deadlines | 2 | 2 | 4 | 1 | 5 | 5 | 3 | 22 |
 | Ammunition ledger | 2 | 2 | 2 | 4 | 5 | 4 | 3 | 22 |
 | Condominium boards | 2 | 2 | 5 | 5 | 3 | 2 | 2 | 21 |
+| Family guardian reports | 2 | 1 | 4 | 4 | 4 | 3 | 3 | 21 |
 | Residence status renewal | 3 | 2 | 3 | 2 | 4 | 4 | 3 | 21 |
 | Licence expiry | 2 | 2 | 2 | 2 | 5 | 5 | 3 | 21 |
 | Parent's hospital or facility admission | 2 | 2 | 2 | 1 | 3 | 5 | 3 | 18 |
@@ -55,16 +56,25 @@ several of them free. Easy-to-build deadline trackers are already crowded, so ea
 - **Main risk:** safety. The Japanese guideline does not recommend oral immunotherapy as general
   practice and warns against casual increases at home. The app must follow amounts set by a
   doctor and never propose an increase, which also could make it a medical device.
+- **App Store:** guideline 5.1.1(ix) says healthcare apps should come from a legal entity, not an
+  individual. Limiting the app to records avoids most of this but removes the action that set it apart.
 
-## Family guardian reports
+## Family guardian reports: do not build
 
-- **Problem:** a yearly report with inventory, passbook copies and evidence. The Tokyo court sends no reminder, and lateness can lead to dismissal.
-- **Size:** 259,901 users of the system. If relatives hold the 16.4% seen in 2025
-  appointments, about 42,600 × ¥11,000 = ¥470M a year. That share is an assumption.
-- **Competition:** かんたん後見 has sold forms and reminders for ¥11,000/yr since 2018. Receipt
-  capture, bank import and family sharing are not mentioned on its pages.
-- **Main risk:** the 2026 reform replaces guardianship with need-limited assistance by December 2028,
-  so forms will change and use may become shorter. The incumbent also holds a patent whose claims were not read.
+- **Need:** real. Family guardians interviewed by the government called the yearly report a heavy burden.
+- **Tools already there:** the courts give out an Excel set with formulas. 後見アシスト reads passbook
+  photos, drafts the report and outputs Excel, free during its preview. SMBC launched receipts, bank
+  sync and court reports at ¥990/mo in 2022 (current availability not confirmed). かんたん後見 costs ¥11,000/yr.
+- **Size:** the number of relatives now serving is not published. Applying the 2025 and 2019 appointment
+  shares (16.4% and 21.8%) to 259,901 users gives about 43,000 to 57,000. At ¥990 a month, ¥500,000 a
+  month takes about 505 users, roughly 1% of them, and municipalities themselves struggle to contact them.
+- **Reform:** existing guardianships stay under the old rules. New cases, on a date no later than December
+  2028, become assistance that ends when the need ends. A yearly report on the person's condition
+  remains, along with whatever the court orders. Forms may change, and online filing opens by June 2028.
+- **Paying:** reasonable costs can come from the ward's property. Whether software qualifies was not found.
+- **Law:** a tool that formats the user's own input looks defensible, but the ministry's 2018 answer covered
+  company registration, not court documents. Individual advice would cross the line. Bank data
+  adds leak reporting duties, and the App Store asks for a legal entity when sensitive information is required.
 
 ## Disabled child paperwork
 
@@ -79,7 +89,7 @@ several of them free. Easy-to-build deadline trackers are already crowded, so ea
 
 ## Adult children supporting ageing parents
 
-6.288 million people cared for family in 2022, but the three ideas checked for them are weaker than the finalists.
+6.288 million people cared for family in 2022, but the three ideas checked for them are weak.
 
 - **Hospital visits:** fails the gate. かぞくののーと (¥300/mo for five people) already records who
   accompanies the parent and what to bring. At least three free or cheap apps log visits, and ケアノテ
@@ -90,13 +100,12 @@ several of them free. Easy-to-build deadline trackers are already crowded, so ea
 - **Admission:** fails the gate. Packing lists and move-in checklists are free, partly because
   facility referral pays for them, and the need lasts weeks.
 
-Within this group, family guardian reports remain the strongest candidate.
-
 ## What to check next
 
-- Food allergy: interview five families on a doctor's home plan, and one paediatric allergist, on
-  what they record and whether the doctor would use a report. Confirm device status before building.
-- All: willingness to pay. The evidence here is prices of similar products, not sales.
+- Start from a problem observed in a real household, then check competition. Searching by market
+  found existing products each time a niche was examined closely.
+- Disabled child paperwork has not had the same deep check as guardian reports, so its gap may also shrink.
+- Willingness to pay. The evidence here is prices of similar products, not sales.
 
 ## Limits
 
