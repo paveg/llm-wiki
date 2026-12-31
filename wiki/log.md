@@ -2,6 +2,11 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2026-12-31 — query: whether a household finance app can avoid bank connection outages
+
+- Saved raw input to sources/household-finance-apps-2026-12.md (from fetch-tool summaries).
+- Added a short section to wiki/underserved-app-candidates-japan.md.
+
 ## 2026-12-31 — query: whether party and reunion organisers need another app
 
 - Saved raw input to sources/party-organiser-apps-2026-12.md (from fetch-tool summaries).

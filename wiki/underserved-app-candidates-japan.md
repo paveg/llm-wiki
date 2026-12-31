@@ -2,7 +2,7 @@
 title: Underserved App Candidates in Japan (Deadline-Driven Niches)
 updated: 2026-12-31
 tags: [market-research, mobile-apps, japan, pricing]
-sources: [../sources/niche-app-survey-2026-12.md, ../sources/food-allergy-home-intake.md, ../sources/disabled-child-procedures.md, ../sources/family-guardian-reports.md, ../sources/family-guardian-tools-2026-12.md, ../sources/parent-care-apps-2026-12.md, ../sources/wedding-planning-apps-2026-12.md, ../sources/party-organiser-apps-2026-12.md]
+sources: [../sources/niche-app-survey-2026-12.md, ../sources/food-allergy-home-intake.md, ../sources/disabled-child-procedures.md, ../sources/family-guardian-reports.md, ../sources/family-guardian-tools-2026-12.md, ../sources/parent-care-apps-2026-12.md, ../sources/wedding-planning-apps-2026-12.md, ../sources/party-organiser-apps-2026-12.md, ../sources/household-finance-apps-2026-12.md]
 ---
 
 # Underserved App Candidates in Japan (Deadline-Driven Niches)
@@ -111,6 +111,16 @@ by advertising or gift payment fees, and after-party organisers have イベサ�
 Checked separately and not scored. Each step has a free or cheap tool: 調整さん and LINE's scheduling agent for dates,
 のみらく for restaurants, 幹事Pay for collecting and chasing fees, and a ¥800 kit for reunion rosters. LINE already holds the
 group chat, so an added app has to pull participants out of it. Handling the money may require registration.
+
+## Household finance: do not build
+
+Checked separately and not scored. The complaint is real: ドコモSMTBネット銀行 stopped API connections from 2026-12-15 to about
+2027-01-31. But the bank stopped them, so Moneytree has the same outage and a new app would too.
+
+- Fetching account data needs registration and a contract with each bank.
+- Reading screenshots, CSV files or notification emails avoids fetching from the bank, but free tools already do it and the
+  user takes on the work that automatic connections remove. Whether every such design falls outside registration was not confirmed.
+- Money Forward ME and Moneytree already connect to AI assistants.
 
 ## What to check next
 
