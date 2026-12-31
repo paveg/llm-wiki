@@ -2,7 +2,7 @@
 title: Underserved App Candidates in Japan (Deadline-Driven Niches)
 updated: 2026-12-31
 tags: [market-research, mobile-apps, japan, pricing]
-sources: [../sources/niche-app-survey-2026-12.md, ../sources/food-allergy-home-intake.md, ../sources/disabled-child-procedures.md, ../sources/family-guardian-reports.md]
+sources: [../sources/niche-app-survey-2026-12.md, ../sources/food-allergy-home-intake.md, ../sources/disabled-child-procedures.md, ../sources/family-guardian-reports.md, ../sources/parent-care-apps-2026-12.md]
 ---
 
 # Underserved App Candidates in Japan (Deadline-Driven Niches)
@@ -10,10 +10,10 @@ sources: [../sources/niche-app-survey-2026-12.md, ../sources/food-allergy-home-i
 Question: which narrow Japanese markets have weak competition, a clear cost for doing
 nothing, and work that a chat assistant does not finish (monitoring, evidence, several people)?
 
-**Answer (December 2026):** three of twelve candidates pass the competition gate: home
-intake for food allergy, paperwork for families of disabled children, and court reports by
-family guardians. Their scores are within two points, so the order is not decisive. Demand
-is unproven for all three.
+**Answer (December 2026):** four of fifteen candidates pass the competition gate. Home
+intake for food allergy, court reports by family guardians and paperwork for families of
+disabled children score within two points of each other, so their order is not decisive.
+Clearing up a parent's contracts also passes but scores lower. Demand is unproven for all four.
 
 ## Scores
 
@@ -25,7 +25,9 @@ number of potential buyers is unknown. A candidate passes only if "Gap" (weak co
 | **Food allergy home intake** | 2 | 4 | 3 | 5 | 4 | 3 | 3 | 24 |
 | **Family guardian reports** | 2 | 3 | 4 | 4 | 4 | 3 | 3 | 23 |
 | **Disabled child paperwork** | 3 | 3 | 3 | 3 | 3 | 4 | 3 | 22 |
+| **Parent's contracts** | 2 | 3 | 3 | 2 | 2 | 4 | 3 | 19 |
 | Ticket lottery deadlines | 2 | 1 | 5 | 5 | 5 | 5 | 3 | 26 |
+| Parent's hospital visits | 3 | 2 | 4 | 4 | 4 | 4 | 3 | 24 |
 | Drone flight logs | 2 | 1 | 5 | 4 | 5 | 4 | 3 | 24 |
 | Breeder ledgers | 2 | 2 | 5 | 5 | 4 | 3 | 3 | 24 |
 | Co-parenting after divorce | 2 | 2 | 5 | 5 | 3 | 3 | 2 | 22 |
@@ -34,6 +36,7 @@ number of potential buyers is unknown. A candidate passes only if "Gap" (weak co
 | Condominium boards | 2 | 2 | 5 | 5 | 3 | 2 | 2 | 21 |
 | Residence status renewal | 3 | 2 | 3 | 2 | 4 | 4 | 3 | 21 |
 | Licence expiry | 2 | 2 | 2 | 2 | 5 | 5 | 3 | 21 |
+| Parent's hospital or facility admission | 2 | 2 | 2 | 1 | 3 | 5 | 3 | 18 |
 
 Ticket deadlines score highest in total but fail the gate: one comparison lists seven apps,
 several of them free. Easy-to-build deadline trackers are already crowded, so ease of building works against a gap.
@@ -73,6 +76,21 @@ several of them free. Easy-to-build deadline trackers are already crowded, so ea
   ミライロID added handbook renewal links in December 2026, starting with Yokohama.
 - **Main risk:** municipalities already mail notices, rules vary by municipality, and no one was
   found paying for this. ミライロID could extend to other certificates.
+
+## Adult children supporting ageing parents
+
+6.288 million people cared for family in 2022, but the three ideas checked for them are weaker than the finalists.
+
+- **Hospital visits:** fails the gate. かぞくののーと (¥300/mo for five people) already records who
+  accompanies the parent and what to bring. At least three free or cheap apps log visits, and ケアノテ
+  launched in November 2026. Few have visible ratings, so supply has grown before proven demand.
+- **Contracts:** Keepy lists contracts and gives family a cancellation checklist (free, or ¥3,480
+  once). No product found follows a parent's cancellations to completion. Identity checks often
+  require the parent, and the work is mostly done once.
+- **Admission:** fails the gate. Packing lists and move-in checklists are free, partly because
+  facility referral pays for them, and the need lasts weeks.
+
+Within this group, family guardian reports remain the strongest candidate.
 
 ## What to check next
 

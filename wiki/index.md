@@ -35,4 +35,4 @@ it relates to; this index is the top-level entry point.
 
 ## Product & market research
 
-- [Underserved App Candidates in Japan](./underserved-app-candidates-japan.md) — twelve deadline-driven niches scored; food allergy home intake, family guardian reports and disabled child paperwork pass the competition gate.
+- [Underserved App Candidates in Japan](./underserved-app-candidates-japan.md) — fifteen niches scored, including apps for adult children supporting parents; food allergy home intake, family guardian reports and disabled child paperwork lead.

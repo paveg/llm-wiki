@@ -2,6 +2,11 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2026-12-31 — query: competition for apps that help adult children support ageing parents
+
+- Saved raw input to sources/parent-care-apps-2026-12.md (from fetch-tool summaries).
+- Updated wiki/underserved-app-candidates-japan.md with three candidates (hospital visits, contracts, admission).
+
 ## 2026-12-31 — query: which narrow app markets in Japan have weak competition
 
 - Saved raw input to sources/food-allergy-home-intake.md, sources/family-guardian-reports.md, sources/disabled-child-procedures.md and sources/niche-app-survey-2026-12.md (from fetch-tool summaries).
