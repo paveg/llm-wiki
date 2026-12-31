@@ -2,6 +2,11 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2026-12-31 — query: whether wedding preparation leaves room for an app
+
+- Saved raw input to sources/wedding-planning-apps-2026-12.md (from fetch-tool summaries).
+- Added a short section to wiki/underserved-app-candidates-japan.md.
+
 ## 2026-12-31 — query: whether to build an app for family guardian reports
 
 - Saved raw input to sources/family-guardian-tools-2026-12.md (from fetch-tool summaries).

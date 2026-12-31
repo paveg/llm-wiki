@@ -2,7 +2,7 @@
 title: Underserved App Candidates in Japan (Deadline-Driven Niches)
 updated: 2026-12-31
 tags: [market-research, mobile-apps, japan, pricing]
-sources: [../sources/niche-app-survey-2026-12.md, ../sources/food-allergy-home-intake.md, ../sources/disabled-child-procedures.md, ../sources/family-guardian-reports.md, ../sources/family-guardian-tools-2026-12.md, ../sources/parent-care-apps-2026-12.md]
+sources: [../sources/niche-app-survey-2026-12.md, ../sources/food-allergy-home-intake.md, ../sources/disabled-child-procedures.md, ../sources/family-guardian-reports.md, ../sources/family-guardian-tools-2026-12.md, ../sources/parent-care-apps-2026-12.md, ../sources/wedding-planning-apps-2026-12.md]
 ---
 
 # Underserved App Candidates in Japan (Deadline-Driven Niches)
@@ -99,6 +99,12 @@ several of them free. Easy-to-build deadline trackers are already crowded, so ea
   require the parent, and the work is mostly done once.
 - **Admission:** fails the gate. Packing lists and move-in checklists are free, partly because
   facility referral pays for them, and the need lasts weeks.
+
+## Wedding preparation: do not build
+
+Checked separately and not scored. About 218,000 couples a year hold a reception (505,656 marriages × 43.1%),
+but each uses such an app once. Checklists, invitations, replies and some seating charts are already free, funded
+by advertising or gift payment fees, and after-party organisers have イベサポ.
 
 ## What to check next
 
