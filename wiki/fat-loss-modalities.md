@@ -30,3 +30,4 @@ win on absolute fat loss; combine aerobic with resistance to keep muscle.
 - [Resistance Training Dose-Response (Volume & Frequency)](./rt-dose-response.md) —
   the muscle-*gain* side of body composition (volume/frequency for hypertrophy &
   strength); this page covers the fat-*loss* side and FFM retention.
+- [Estimating Energy Intake from Body Weight](./weight-based-intake-estimation.md) — the intake side: what weight changes say about calories eaten.

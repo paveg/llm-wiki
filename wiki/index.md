@@ -25,6 +25,11 @@ it relates to; this index is the top-level entry point.
 - [Resistance Training for Sarcopenia (Older Adults)](./rt-sarcopenia.md) — improves strength/function in sarcopenia, but gains fall below clinical-importance thresholds (24-RCT meta-analysis).
 - [Resistance Training for Type 2 Diabetes (Older Adults)](./rt-type2-diabetes.md) — improves insulin resistance (HbA1c −0.55%), muscle, and CRP in older T2DM adults (43-RCT meta-analysis).
 
+## Nutrition & diet apps
+
+- [Estimating Energy Intake from Body Weight](./weight-based-intake-estimation.md) — accurate for groups (within 40 kcal/d), rough for individuals (RMS 215 kcal/d); weighing is kept up better than food logging.
+- [Diet Coaching Apps That Work from Weight](./weight-only-diet-coaching-apps.md) — which apps adjust intake without a meal log, prices, complaints, and standalone vs workout-app feature.
+
 ## Programming languages
 
 - [tsugi (Programming Language)](./tsugi.md) — WasmGC-only, GC'd, Swift/OCaml-style language; compared with Go, Rust, TypeScript, MoonBit.
