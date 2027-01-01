@@ -48,3 +48,4 @@ alone, and a commercial TMDB licence has no public price.
 
 - [Open App Search Across Genres](./open-app-search.md) — the search that led to starting from weekly habits
 - [Paid Apps People Complain About in Japan](./paid-app-complaints-japan.md) — other crowded recording categories
+- [Steam Backlog Picker](./steam-backlog-picker.md) — picking a game from a Steam library, rejected

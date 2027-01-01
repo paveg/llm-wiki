@@ -51,3 +51,4 @@ It still fails:
 - [Underserved App Candidates in Japan](./underserved-app-candidates-japan.md) — scored deadline-driven niches
 - [Paid Apps People Complain About in Japan](./paid-app-complaints-japan.md) — search that started from low-star reviews
 - [Movie Watching Apps in Japan](./movie-watching-apps.md) — one weekly habit checked step by step
+- [Steam Backlog Picker](./steam-backlog-picker.md) — picking a game from a Steam library, rejected

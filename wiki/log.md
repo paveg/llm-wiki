@@ -2,6 +2,11 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2027-01-01 — query: whether to build a Steam backlog picker
+
+- Saved raw input to sources/steam-backlog-apps-2027-01.md (from search results and fetch-tool summaries).
+- Created wiki/steam-backlog-picker.md; updated wiki/index.md; linked from wiki/open-app-search.md and wiki/movie-watching-apps.md.
+
 ## 2027-01-01 — query: whether to build an app for watching films
 
 - Saved raw input to sources/movie-watching-apps-2027-01.md (from search results and fetch-tool summaries).
