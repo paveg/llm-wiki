@@ -2,6 +2,11 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2027-01-01 — query: whether to build a home stock app
+
+- Saved raw input to sources/home-stock-apps-2027-01.md (from fetch-tool summaries).
+- Added a "do not build" section to wiki/paid-app-complaints-japan.md.
+
 ## 2027-01-01 — query: which paid apps people keep complaining about
 
 - Saved raw input to sources/app-store-complaints-japan-2026-12.md (from fetch-tool summaries).

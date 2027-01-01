@@ -2,7 +2,7 @@
 title: Paid Apps People Complain About in Japan
 updated: 2027-01-01
 tags: [product, market-research, japan, app-store]
-sources: [../sources/app-store-complaints-japan-2026-12.md]
+sources: [../sources/app-store-complaints-japan-2026-12.md, ../sources/home-stock-apps-2027-01.md]
 ---
 
 # Paid Apps People Complain About in Japan
@@ -10,7 +10,7 @@ sources: [../sources/app-store-complaints-japan-2026-12.md]
 Question: in which app categories do people pay and still complain, where the data can stay on the device and no
 third-party API is needed?
 
-Answer: sheet music viewers look strongest. Home stock and collection records follow, both crowded. None has been checked
+Answer: sheet music viewers look strongest. Collection records follow but are crowded, and a closer look rejected home stock. None has been checked
 with users yet.
 
 | Category | Who pays now | Repeated complaint | Main weakness |
@@ -27,6 +27,18 @@ with users yet.
 - 10.2% of people aged 10 or older in Japan played an instrument in 2021. How many read scores on a tablet is unknown.
 - A possible system of action: keep every annotation version, then pick the bars to practise next from marks and the concert date.
   Practice journals exist as separate apps; whether any viewer does this was not checked.
+
+## Home stock: do not build
+
+- The best idea is already free. おうちストック predicts run-out, updates from LINE and builds the shopping list at no charge. Refill
+  needs one tap when an item is opened.
+- Paying is unproven. Restocker has a similar prediction from ¥300 a month and only 2 ratings. Limiter, the most rated at 6,805, charges
+  ¥120 a month in its description.
+- Recording is the weak point. Reviews and makers describe entry as tedious, and every item used needs a record.
+- Shops avoid that work: Amazon refills the cart from purchase history in Japan, and 定期おトク便 repeats an order.
+- What remains is reliability, since うちメモ and Limiter reviews report lost data. That fixes a defect but gives little reason to pay.
+
+This would change if people were found who already pay, or spend time every week, to track home stock.
 
 ## Dropped
 
