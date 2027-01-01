@@ -2,6 +2,11 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2027-01-01 — query: whether to build an app for watching films
+
+- Saved raw input to sources/movie-watching-apps-2027-01.md (from search results and fetch-tool summaries).
+- Created wiki/movie-watching-apps.md; updated wiki/index.md; linked from wiki/open-app-search.md and wiki/paid-app-complaints-japan.md.
+
 ## 2027-01-01 — query: whether any genre has an uncovered app idea
 
 - Saved raw input to sources/open-app-search-2027-01.md (from search results and fetch-tool summaries).
