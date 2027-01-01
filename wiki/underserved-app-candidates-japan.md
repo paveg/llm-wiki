@@ -137,3 +137,4 @@ Checked separately and not scored. The complaint is real: ドコモSMTBネット
 ## Related
 
 - [Paid Apps People Complain About in Japan](./paid-app-complaints-japan.md) — a second search that starts from paying, dissatisfied users
+- [Open App Search Across Genres](./open-app-search.md) — later search without a fixed genre

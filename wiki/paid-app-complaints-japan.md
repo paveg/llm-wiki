@@ -79,3 +79,4 @@ Look again if a large Japanese grocery or daily goods shop lets outside AI place
 ## Related
 
 - [Underserved App Candidates in Japan](./underserved-app-candidates-japan.md) — earlier candidates and why most were dropped
+- [Open App Search Across Genres](./open-app-search.md) — later search without a fixed genre

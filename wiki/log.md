@@ -2,6 +2,11 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2027-01-01 — query: whether any genre has an uncovered app idea
+
+- Saved raw input to sources/open-app-search-2027-01.md (from search results and fetch-tool summaries).
+- Created wiki/open-app-search.md; updated wiki/index.md; linked from the two related app research pages.
+
 ## 2027-01-01 — query: whether to build a sheet music viewer
 
 - Saved raw input to sources/sheet-music-apps-2027-01.md (from fetch-tool summaries).

@@ -37,3 +37,4 @@ it relates to; this index is the top-level entry point.
 
 - [Underserved App Candidates in Japan](./underserved-app-candidates-japan.md) — fifteen niches scored, none ready to build; includes a deep dive that rejects family guardian reports.
 - [Paid Apps People Complain About in Japan](./paid-app-complaints-japan.md) — low-star reviews of paid apps; sheet music viewers and home stock examined and rejected.
+- [Open App Search Across Genres](./open-app-search.md) — 26 areas checked for rivals first; none passed.
