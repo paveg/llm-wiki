@@ -2,7 +2,7 @@
 title: Paid Apps People Complain About in Japan
 updated: 2027-01-01
 tags: [product, market-research, japan, app-store]
-sources: [../sources/app-store-complaints-japan-2026-12.md, ../sources/home-stock-apps-2027-01.md]
+sources: [../sources/app-store-complaints-japan-2026-12.md, ../sources/home-stock-apps-2027-01.md, ../sources/ai-reordering-japan-2027-01.md]
 ---
 
 # Paid Apps People Complain About in Japan
@@ -38,7 +38,24 @@ with users yet.
 - Shops avoid that work: Amazon refills the cart from purchase history in Japan, and 定期おトク便 repeats an order.
 - What remains is reliability, since うちメモ and Limiter reviews report lost data. That fixes a defect but gives little reason to pay.
 
-This would change if people were found who already pay, or spend time every week, to track home stock.
+### Stock records as the reason for an AI to reorder
+
+The idea: the app keeps the stock and passes "buy this, because" over MCP, and an AI places the order. The need is plausible,
+since 35.5% of 510 subscription buyers in a 2017 survey had goods pile up. It still does not hold as a product in Japan now.
+
+| Step | In Japan, January 2027 |
+| --- | --- |
+| Fully automatic order | Rakuten forbids automated orders. No route for a stock app was found at Amazon |
+| Fill the cart, person approves | Amazon does this itself. Muse can buy from eligible Shopify stores after approval |
+| Link to a product page | Possible, but the person does the rest |
+
+- This breaks the condition of not depending on other companies' APIs or permission: the shop and the AI both decide whether it works.
+- The split works technically, but the app keeps the weak half. The shop has purchase history, the AI has the conversation, and the
+  person still records use. Nothing found shows that people would pay for the reason alone.
+- スマートマットライト removed the recording with a scale and reordered from Amazon, yet ended in September 2025. The reason is unknown.
+
+Look again if a large Japanese grocery or daily goods shop lets outside AI place orders. Green Beans plans this within fiscal
+2026. Finding people who already pay, or spend time every week, to track home stock would also change the answer.
 
 ## Dropped
 

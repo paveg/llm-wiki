@@ -2,6 +2,11 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2027-01-01 — query: whether stock records can drive AI reordering in Japan
+
+- Saved raw input to sources/ai-reordering-japan-2027-01.md (from fetch-tool summaries).
+- Added a subsection under "Home stock" in wiki/paid-app-complaints-japan.md.
+
 ## 2027-01-01 — query: whether to build a home stock app
 
 - Saved raw input to sources/home-stock-apps-2027-01.md (from fetch-tool summaries).
