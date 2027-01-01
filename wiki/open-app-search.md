@@ -52,3 +52,4 @@ It still fails:
 - [Paid Apps People Complain About in Japan](./paid-app-complaints-japan.md) — search that started from low-star reviews
 - [Movie Watching Apps in Japan](./movie-watching-apps.md) — one weekly habit checked step by step
 - [Steam Backlog Picker](./steam-backlog-picker.md) — picking a game from a Steam library, rejected
+- [Steam Complaint-Driven Game Ideas](./steam-complaint-driven-game-ideas.md) — rebuilding flawed Steam games, none passed

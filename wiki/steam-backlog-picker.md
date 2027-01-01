@@ -38,3 +38,4 @@ Weak. Two sellers charge about $3 a month, but neither publishes paying users, a
 
 - [Movie Watching Apps in Japan](./movie-watching-apps.md) — another hobby where deciding what to do next is crowded
 - [Open App Search Across Genres](./open-app-search.md) — the wider search for uncovered ideas
+- [Steam Complaint-Driven Game Ideas](./steam-complaint-driven-game-ideas.md) — rebuilding flawed Steam games, none passed

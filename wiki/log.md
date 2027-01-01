@@ -2,6 +2,11 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2027-01-01 — query: Steam games that sell despite negative reviews
+
+- Saved raw notes to sources/steam-negative-reviews-2027-01.md (fetch-tool extracts; Steam and SteamSpy not directly reachable).
+- Created wiki/steam-complaint-driven-game-ideas.md under new category "Product & market research".
+
 ## 2027-01-01 — query: whether to build a Steam backlog picker
 
 - Saved raw input to sources/steam-backlog-apps-2027-01.md (from search results and fetch-tool summaries).

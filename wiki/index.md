@@ -40,3 +40,4 @@ it relates to; this index is the top-level entry point.
 - [Open App Search Across Genres](./open-app-search.md) — 27 areas checked for rivals first; none passed.
 - [Movie Watching Apps in Japan](./movie-watching-apps.md) — recording, cinema and streaming steps checked; not worth building while data terms stay closed.
 - [Steam Backlog Picker](./steam-backlog-picker.md) — free rivals already pick the next game from a Steam library; rejected.
+- [Steam Complaint-Driven Game Ideas](./steam-complaint-driven-game-ideas.md) — rebuilding flawed Steam sellers as a solo developer; 27 games read, none passed.
