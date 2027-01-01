@@ -2,6 +2,11 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2027-01-01 — query: Steam games that sell despite negative reviews
+
+- Saved raw notes to sources/steam-negative-reviews-2027-01.md (fetch-tool extracts; Steam and SteamSpy not directly reachable).
+- Created wiki/steam-complaint-driven-game-ideas.md under new category "Product & market research".
+
 ## 2026-12-31 — query: is there room for a diet coach that needs only body weight?
 
 - Filed wiki/weight-only-diet-coaching-apps.md under new category "Nutrition & diet apps".
