@@ -54,4 +54,5 @@ Owner counts in the source are SteamSpy estimates, not sales.
 
 ## Related
 
-- [Wiki Index](./index.md) — no other market research page is on this branch yet
+- [Steam Backlog Picker](./steam-backlog-picker.md) — an app for Steam players, rejected because free rivals exist
+- [Open App Search Across Genres](./open-app-search.md) — the same kind of search for apps instead of games

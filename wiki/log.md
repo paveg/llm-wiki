@@ -7,6 +7,71 @@ Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>
 - Saved raw notes to sources/steam-negative-reviews-2027-01.md (fetch-tool extracts; Steam and SteamSpy not directly reachable).
 - Created wiki/steam-complaint-driven-game-ideas.md under new category "Product & market research".
 
+## 2027-01-01 — query: whether to build a Steam backlog picker
+
+- Saved raw input to sources/steam-backlog-apps-2027-01.md (from search results and fetch-tool summaries).
+- Created wiki/steam-backlog-picker.md; updated wiki/index.md; linked from wiki/open-app-search.md and wiki/movie-watching-apps.md.
+
+## 2027-01-01 — query: whether to build an app for watching films
+
+- Saved raw input to sources/movie-watching-apps-2027-01.md (from search results and fetch-tool summaries).
+- Created wiki/movie-watching-apps.md; updated wiki/index.md; linked from wiki/open-app-search.md and wiki/paid-app-complaints-japan.md.
+
+## 2027-01-01 — query: whether any genre has an uncovered app idea
+
+- Saved raw input to sources/open-app-search-2027-01.md (from search results and fetch-tool summaries).
+- Created wiki/open-app-search.md; updated wiki/index.md; linked from the two related app research pages.
+
+## 2027-01-01 — query: whether to build a sheet music viewer
+
+- Saved raw input to sources/sheet-music-apps-2027-01.md (from fetch-tool summaries).
+- Changed the verdict on sheet music viewers to "do not build" in wiki/paid-app-complaints-japan.md; updated wiki/index.md.
+
+## 2027-01-01 — query: whether stock records can drive AI reordering in Japan
+
+- Saved raw input to sources/ai-reordering-japan-2027-01.md (from fetch-tool summaries).
+- Added a subsection under "Home stock" in wiki/paid-app-complaints-japan.md.
+
+## 2027-01-01 — query: whether to build a home stock app
+
+- Saved raw input to sources/home-stock-apps-2027-01.md (from fetch-tool summaries).
+- Added a "do not build" section to wiki/paid-app-complaints-japan.md.
+
+## 2027-01-01 — query: which paid apps people keep complaining about
+
+- Saved raw input to sources/app-store-complaints-japan-2026-12.md (from fetch-tool summaries).
+- Created wiki/paid-app-complaints-japan.md; updated wiki/index.md; linked from wiki/underserved-app-candidates-japan.md.
+
+## 2026-12-31 — query: whether a household finance app can avoid bank connection outages
+
+- Saved raw input to sources/household-finance-apps-2026-12.md (from fetch-tool summaries).
+- Added a short section to wiki/underserved-app-candidates-japan.md.
+
+## 2026-12-31 — query: whether party and reunion organisers need another app
+
+- Saved raw input to sources/party-organiser-apps-2026-12.md (from fetch-tool summaries).
+- Added a short section to wiki/underserved-app-candidates-japan.md.
+
+## 2026-12-31 — query: whether wedding preparation leaves room for an app
+
+- Saved raw input to sources/wedding-planning-apps-2026-12.md (from fetch-tool summaries).
+- Added a short section to wiki/underserved-app-candidates-japan.md.
+
+## 2026-12-31 — query: whether to build an app for family guardian reports
+
+- Saved raw input to sources/family-guardian-tools-2026-12.md (from fetch-tool summaries).
+- Updated wiki/underserved-app-candidates-japan.md: family guardian reports now fail the competition gate; added App Store limits to food allergy.
+
+## 2026-12-31 — query: competition for apps that help adult children support ageing parents
+
+- Saved raw input to sources/parent-care-apps-2026-12.md (from fetch-tool summaries).
+- Updated wiki/underserved-app-candidates-japan.md with three candidates (hospital visits, contracts, admission).
+
+## 2026-12-31 — query: which narrow app markets in Japan have weak competition
+
+- Saved raw input to sources/food-allergy-home-intake.md, sources/family-guardian-reports.md, sources/disabled-child-procedures.md and sources/niche-app-survey-2026-12.md (from fetch-tool summaries).
+- Created wiki/underserved-app-candidates-japan.md under new category "Product & market research".
+
 ## 2026-12-31 — query: is there room for a diet coach that needs only body weight?
 
 - Filed wiki/weight-only-diet-coaching-apps.md under new category "Nutrition & diet apps".
