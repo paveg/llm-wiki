@@ -2,7 +2,7 @@
 title: Paid Apps People Complain About in Japan
 updated: 2027-01-01
 tags: [product, market-research, japan, app-store]
-sources: [../sources/app-store-complaints-japan-2026-12.md, ../sources/home-stock-apps-2027-01.md, ../sources/ai-reordering-japan-2027-01.md]
+sources: [../sources/app-store-complaints-japan-2026-12.md, ../sources/home-stock-apps-2027-01.md, ../sources/ai-reordering-japan-2027-01.md, ../sources/sheet-music-apps-2027-01.md]
 ---
 
 # Paid Apps People Complain About in Japan
@@ -10,8 +10,8 @@ sources: [../sources/app-store-complaints-japan-2026-12.md, ../sources/home-stoc
 Question: in which app categories do people pay and still complain, where the data can stay on the device and no
 third-party API is needed?
 
-Answer: sheet music viewers look strongest. Collection records follow but are crowded, and a closer look rejected home stock. None has been checked
-with users yet.
+Answer: none is ready to build. Sheet music viewers looked strongest from reviews alone, but a closer look found a new app
+with the same answer to lost annotations. Home stock was rejected too, and collection records are crowded.
 
 | Category | Who pays now | Repeated complaint | Main weakness |
 | --- | --- | --- | --- |
@@ -19,14 +19,20 @@ with users yet.
 | Home stock | Limiter ¥120 a month; うちメモ ¥360 | data lost, tedious entry | many new apps, some already predict run-out |
 | Collections and books | monoca 2 full version | data lost, no way to move it | many free apps |
 
-## Sheet music viewers
+## Sheet music viewers: do not build
 
-- Both leading apps have the same complaint. Reviews of forScore report vanishing annotations from 2022 to August 2026;
-  Piascore reviews report lost or overwritten scores, and crashes after version 7 in September 2026.
-- Lost annotations cannot be recreated easily before a performance, and a chat assistant does not replace a page on a music stand.
-- 10.2% of people aged 10 or older in Japan played an instrument in 2021. How many read scores on a tablet is unknown.
-- A possible system of action: keep every annotation version, then pick the bars to practise next from marks and the concert date.
-  Practice journals exist as separate apps; whether any viewer does this was not checked.
+- The planned difference exists. Folio Stand saves every change to marks as a version and restores them in two taps, free for 15
+  scores.
+- The complaint is real but small. Reviews of forScore report vanishing annotations from 2022 to August 2026, yet it averages 4.5
+  from 1,092 ratings in Japan. In a survey of 51 digital score users, complaints were about batteries, screens and score prices.
+- Paying for safer marks is unproven. People pay for forScore as a whole, and no one was found paying for this alone.
+- The market size is unknown. 10.2% of people aged 10 or older in Japan played an instrument in 2021, but no survey gives the share
+  who read scores on a tablet.
+- Practice planning is taken as well. Practis Score logs time by page and trouble spot, and PracticePal AI builds routines.
+- New viewers struggle to be noticed: SheetDeck and OpenScore each had one rating. Matching forScore's pen input and
+  setlists comes before any difference shows.
+
+This would change if several players were found who lost marks, and would switch and pay to avoid it.
 
 ## Home stock: do not build
 

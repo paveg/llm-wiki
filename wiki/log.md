@@ -2,6 +2,11 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2027-01-01 — query: whether to build a sheet music viewer
+
+- Saved raw input to sources/sheet-music-apps-2027-01.md (from fetch-tool summaries).
+- Changed the verdict on sheet music viewers to "do not build" in wiki/paid-app-complaints-japan.md; updated wiki/index.md.
+
 ## 2027-01-01 — query: whether stock records can drive AI reordering in Japan
 
 - Saved raw input to sources/ai-reordering-japan-2027-01.md (from fetch-tool summaries).
