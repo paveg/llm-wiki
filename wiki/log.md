@@ -72,6 +72,16 @@ Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>
 - Saved raw input to sources/food-allergy-home-intake.md, sources/family-guardian-reports.md, sources/disabled-child-procedures.md and sources/niche-app-survey-2026-12.md (from fetch-tool summaries).
 - Created wiki/underserved-app-candidates-japan.md under new category "Product & market research".
 
+## 2026-12-31 — query: is there room for a diet coach that needs only body weight?
+
+- Filed wiki/weight-only-diet-coaching-apps.md under new category "Nutrition & diet apps".
+- Saved sources/deficit-app.md, carbon-diet-coach.md, macrofactor.md, diet-coaching-app-survey-2026-12.md, apple-health-app-guidelines.md (from fetch-tool summaries).
+
+## 2026-12-31 — ingest: https://pmc.ncbi.nlm.nih.gov/articles/PMC4515869 and https://pmc.ncbi.nlm.nih.gov/articles/PMC6416539/
+
+- Saved sources/energy-intake-from-weight.md and sources/goaltracker-self-monitoring.md.
+- Created wiki/weight-based-intake-estimation.md; linked with weight-only-diet-coaching-apps and fat-loss-modalities.
+
 ## 2026-12-16 — ingest: https://blog.cloudflare.com/oidc-workers-bindings/
 
 - Saved raw input to sources/cloudflare-oidc-workers-bindings.md (from fetch-tool summaries; blog host not directly reachable).
