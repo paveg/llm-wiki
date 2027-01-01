@@ -10,7 +10,7 @@ sources: [../sources/open-app-search-2027-01.md]
 Question: without fixing a genre, is there an app idea that small new apps, free tools and platforms have not covered?
 Medical ideas and ideas that need another company's API or permission were left out.
 
-Answer: none of 26 areas passed. Ideas were dropped as soon as a close rival or a lack of demand showed.
+Answer: none of 27 areas passed. Ideas were dropped as soon as a close rival or a lack of demand showed.
 
 | Area | Why it was dropped |
 | --- | --- |
@@ -21,7 +21,7 @@ Answer: none of 26 areas passed. Ideas were dropped as soon as a close rival or 
 | Bees and other animals, archery and climbing | small apps exist |
 | Publisher files, Cyber Resilience Act, Opsgenie replacement | many sellers arrived with the deadline |
 | CI debugging, certificate renewal, wire harness design | open source or commercial tools exist |
-| Survey field notes | commercial tools exist |
+| Survey field notes | small apps exist |
 | Orchestra part assignment, excavation records, licensed tour guides, interpreters' glossaries | no clear rival found in one search, but no sign of paying either |
 | Recital running order | nearest miss, see below |
 
