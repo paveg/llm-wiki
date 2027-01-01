@@ -32,3 +32,7 @@ it relates to; this index is the top-level entry point.
 ## Cloud & security
 
 - [Cloudflare OIDC Workers Bindings](./cloudflare-oidc-workers-bindings.md) — keyless calls from Workers to AWS/GCP/Anthropic/OpenAI via Cloudflare-issued OIDC identity (open beta).
+
+## Product & market research
+
+- [Steam Complaint-Driven Game Ideas](./steam-complaint-driven-game-ideas.md) — rebuilding flawed Steam sellers as a solo developer; 27 games read, none passed.
