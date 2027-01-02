@@ -40,6 +40,7 @@ it relates to; this index is the top-level entry point.
 
 ## Product & market research
 
+- [Quick Side Income for a Developer in Japan](./quick-side-income-japan.md) — paid help for an acquaintance beats expert calls, skill markets and new apps for ¥20,000–30,000 a month.
 - [Underserved App Candidates in Japan](./underserved-app-candidates-japan.md) — fifteen niches scored, none ready to build; includes a deep dive that rejects family guardian reports.
 - [Paid Apps People Complain About in Japan](./paid-app-complaints-japan.md) — low-star reviews of paid apps; sheet music viewers and home stock examined and rejected.
 - [Open App Search Across Genres](./open-app-search.md) — 27 areas checked for rivals first; none passed.
