@@ -2,6 +2,11 @@
 
 Append-only, newest first. Each entry: `## <timestamp> — <operation>: <target>`.
 
+## 2027-01-02 — query: quickest way for a developer to earn ¥20,000–30,000 a month
+
+- Saved raw input to sources/quick-side-income-2027-01.md (from search results and fetch-tool summaries).
+- Created wiki/quick-side-income-japan.md; updated wiki/index.md; linked from wiki/open-app-search.md and wiki/underserved-app-candidates-japan.md.
+
 ## 2027-01-01 — query: Steam games that sell despite negative reviews
 
 - Saved raw notes to sources/steam-negative-reviews-2027-01.md (fetch-tool extracts; Steam and SteamSpy not directly reachable).

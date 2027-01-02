@@ -1,6 +1,6 @@
 ---
 title: Open App Search Across Genres
-updated: 2027-01-01
+updated: 2027-01-02
 tags: [product, market-research, competition]
 sources: [../sources/open-app-search-2027-01.md]
 ---
@@ -48,6 +48,7 @@ It still fails:
 
 ## Related
 
+- [Quick Side Income for a Developer in Japan](./quick-side-income-japan.md) — faster income than any app idea
 - [Underserved App Candidates in Japan](./underserved-app-candidates-japan.md) — scored deadline-driven niches
 - [Paid Apps People Complain About in Japan](./paid-app-complaints-japan.md) — search that started from low-star reviews
 - [Movie Watching Apps in Japan](./movie-watching-apps.md) — one weekly habit checked step by step

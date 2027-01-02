@@ -1,6 +1,6 @@
 ---
 title: Underserved App Candidates in Japan (Deadline-Driven Niches)
-updated: 2027-01-01
+updated: 2027-01-02
 tags: [market-research, mobile-apps, japan, pricing]
 sources: [../sources/niche-app-survey-2026-12.md, ../sources/food-allergy-home-intake.md, ../sources/disabled-child-procedures.md, ../sources/family-guardian-reports.md, ../sources/family-guardian-tools-2026-12.md, ../sources/parent-care-apps-2026-12.md, ../sources/wedding-planning-apps-2026-12.md, ../sources/party-organiser-apps-2026-12.md, ../sources/household-finance-apps-2026-12.md]
 ---
@@ -136,5 +136,6 @@ Checked separately and not scored. The complaint is real: ドコモSMTBネット
 
 ## Related
 
+- [Quick Side Income for a Developer in Japan](./quick-side-income-japan.md) — faster income than any app idea
 - [Paid Apps People Complain About in Japan](./paid-app-complaints-japan.md) — a second search that starts from paying, dissatisfied users
 - [Open App Search Across Genres](./open-app-search.md) — later search without a fixed genre
